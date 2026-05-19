@@ -1,0 +1,23 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="style.css" />
+    <title>space invaders</title>
+  </head>
+
+  <body>
+    <div id="container">
+      <h1 class="title is-2">space invaders</h1>
+      <div class="hud">
+        <p id="score">Score: </p>
+        <p id="health">Health: </p>
+      </div>
+        <canvas id="canvas"></canvas>
+        <div id="message"></div>    
+        <p>
+          <button class="button is-dark" id="reset" type="reset" onclick="restart()"> restart </button>
+        </p>
+    </div>
+  </body>
+  <script src="app.js"></script>
+</html>
