@@ -40,11 +40,11 @@ Il giocatore controlla una navicella, spara agli alieni, si protegge dietro barr
 
 - **Fine gioco**:
 
-&nbsp; - **Sconfitta** se HP del giocatore ≤ 0
+- **Sconfitta** se HP del giocatore ≤ 0
 
-&nbsp; - **Sconfitta** se gli alieni scendono fino alla linea del giocatore
+- **Sconfitta** se gli alieni scendono fino alla linea del giocatore
 
-&nbsp; - **Vittoria** se tutti gli alieni vengono eliminati
+- **Vittoria** se tutti gli alieni vengono eliminati
 
 - **Restart** tramite pulsante, con reset completo di variabili e oggetti di gioco.
 
